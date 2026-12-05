@@ -1,0 +1,8 @@
+quantity,published_value,source,our_model,how_it_compares
+Time per seed in-flight (27-seed 3 m grid),about 2 s (authors' estimate for in-flight release),Lee et al. 2026 JFR,2.11 s (FLY-NN serpentine) and 1.44 s (BEST),agrees; independent of calibration
+Time per seed stop-and-drop as flown,14.4 s,Lee et al. 2026 JFR,STOP-LEE uses 12 s per stop plus travel,used for calibration (not a check)
+Drop scatter at 5 m (95% radius),0.66 m,Lee et al. 2026 JFR Table 6,0.67 to 0.68 m,used for calibration of GNSS error (not a check)
+Mean offset at 4 to 5 m (hover drop),0.40 to 0.61 m,Lee et al. 2026 JFR,0.03 to 0.11 m from wind alone,model has no constant bias; real tests show a 0.4 to 0.6 m systematic offset
+Mean offset at 10 m (wind 2 to 4 m/s),1.22 m,Lee et al. 2026 JFR Table 6,0.12 to 0.30 m,model underestimates drift at greater height (downwash or stronger wind aloft not modelled); our missions fly at 5 m
+Avicennia marina propagule mass,3.07 +- 0.10 g,Van der Stocken et al. 2015 PLOS ONE,3.28 g assumed,close (7% heavier)
+Effect of a constant 0.2 to 0.6 m placement bias on the comparison,n/a,this study,hit rates fall for all methods (0.76 to 0.27 in flight) but the in-flight/stop hit ratio stays 0.96 to 1.00,ranking and relative gains unchanged

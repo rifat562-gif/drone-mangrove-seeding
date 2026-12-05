@@ -1,0 +1,6 @@
+site,block,seeds_grid,seeds_precision,base_lon,base_lat,base_to_block_m,mean_flooding
+Chakaria,1,1145,1082,91.99685,21.60313,86.5,0.31
+Chakaria,2,1052,781,91.99283,21.59859,65.0,0.272
+Nijhum Dwip,1,1156,549,91.09237,22.09265,236.1,0.396
+Nijhum Dwip,2,1156,194,91.05935,22.03456,256.0,0.423
+Nijhum Dwip,3,1146,529,91.05935,22.05551,174.3,0.211

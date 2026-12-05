@@ -1,0 +1,7 @@
+method,s_per_seed
+"Lee et al. as flown (measured, incl. takeoff and return)",14.4
+"Lee et al. target for in-flight release (stated, not measured)",2.0
+STOP-IDEAL (model),4.09
+"FLY-NN, serpentine, no planning (model)",2.11
+"OURS, old ALNS planner (model)",1.44
+"BEST, final planner (model)",1.44

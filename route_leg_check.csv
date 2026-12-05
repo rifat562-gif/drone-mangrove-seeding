@@ -1,0 +1,7 @@
+site,seed,method,model_min,exact_min,total_err_pct,legs,leg_mean_abs_err_s,leg_max_under_s,leg_max_over_s,legs_off_by_more_than_0p1s
+Chakaria,0,BEST,19.854,19.818,0.186,310,0.0083,0.025,1.405,2
+Chakaria,0,OURS,22.392,22.37,0.097,310,0.006,0.041,0.359,1
+Chakaria,0,FLY-NN,36.141,35.811,0.921,310,0.0669,0.041,4.629,8
+Nijhum Dwip,0,BEST,19.8,19.785,0.076,310,0.004,0.02,0.15,1
+Nijhum Dwip,0,OURS,22.408,22.393,0.064,310,0.0042,0.041,0.043,0
+Nijhum Dwip,0,FLY-NN,36.088,35.916,0.478,310,0.0361,0.041,4.597,7

@@ -1,0 +1,11 @@
+test,site,sorties,release_miss_median_m,hit_sitl,on_target_per_h,note
+baseline (original setup),Chakaria,10,0.132,0.696,251.5,BEST vs ideal stop 229.3 = 1.10
+smooth paths 0.3+0.3 s,Chakaria,10,0.124,0.703,253.5,+0.8%
+baseline (same 9 sorties),Nijhum Dwip,9,0.122,0.667,240.9,
+smooth paths 0.3+0.3 s,Nijhum Dwip,9,0.129,0.651,234.8,-2.5%
+smooth paths 0.5+0.5 s,Chakaria,3,0.209,,,quick test; release line bent; worse
+smooth paths 1.0+1.0 s,Chakaria,3,0.283,,,quick test; worse
+live sideways aiming K=0.5,Chakaria,1,0.227,,,quick test; drone over-reacts; worse
+live sideways aiming K=1,Chakaria,1,0.35,,,quick test; worse
+stiffer PX4 gains (VEL_P 3.0 / P 1.5),Chakaria,1,0.24,,,quick test; worse
+softer PX4 gains (VEL_P 1.2 / P 0.7),Chakaria,2,0.369,,,quick test; worse
