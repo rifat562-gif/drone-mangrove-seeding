@@ -1,0 +1,51 @@
+site,block,layout,cap,method,seeds,flight_min,sorties,on_target_per_h
+Chakaria,1,grid,30,BEST,1145,42.52,39,327.7
+Chakaria,1,grid,30,FLY-LAWN,1145,41.67,39,329.5
+Chakaria,1,grid,30,FLY-NN,1145,48.78,39,315.4
+Chakaria,1,grid,30,STOP-IDEAL,1145,98.71,39,253.6
+Chakaria,1,grid,30,STOP-LEE,1145,265.33,39,105.8
+Chakaria,1,precision,30,BEST,1082,42.0,37,325.4
+Chakaria,1,precision,30,FLY-LAWN,1082,40.19,37,329.3
+Chakaria,1,precision,30,FLY-NN,1082,49.99,37,309.3
+Chakaria,1,precision,30,STOP-IDEAL,1082,93.06,37,254.0
+Chakaria,1,precision,30,STOP-LEE,1082,250.5,37,109.5
+Chakaria,2,grid,30,BEST,1052,33.33,36,342.2
+Chakaria,2,grid,30,FLY-LAWN,1052,78.78,36,259.0
+Chakaria,2,grid,30,FLY-NN,1052,40.6,36,325.5
+Chakaria,2,grid,30,STOP-IDEAL,1052,85.65,36,259.2
+Chakaria,2,grid,30,STOP-LEE,1052,238.77,36,105.0
+Chakaria,2,precision,30,BEST,781,25.21,27,345.3
+Chakaria,2,precision,30,FLY-LAWN,781,58.47,27,263.0
+Chakaria,2,precision,30,FLY-NN,781,34.62,27,317.2
+Chakaria,2,precision,30,STOP-IDEAL,781,62.38,27,261.2
+Chakaria,2,precision,30,STOP-LEE,781,176.01,27,110.4
+Nijhum Dwip,1,grid,30,BEST,1156,76.23,39,264.3
+Nijhum Dwip,1,grid,30,FLY-LAWN,1156,129.65,39,207.1
+Nijhum Dwip,1,grid,30,FLY-NN,1156,85.15,39,252.6
+Nijhum Dwip,1,grid,30,STOP-IDEAL,1156,136.08,39,211.1
+Nijhum Dwip,1,grid,30,STOP-LEE,1156,304.36,39,46.5
+Nijhum Dwip,1,precision,30,BEST,549,34.1,19,253.8
+Nijhum Dwip,1,precision,30,FLY-LAWN,549,60.08,19,197.5
+Nijhum Dwip,1,precision,30,FLY-NN,549,49.35,19,217.4
+Nijhum Dwip,1,precision,30,STOP-IDEAL,549,62.22,19,209.5
+Nijhum Dwip,1,precision,30,STOP-LEE,549,142.09,19,46.2
+Nijhum Dwip,2,grid,30,BEST,1156,81.28,39,249.0
+Nijhum Dwip,2,grid,30,FLY-LAWN,1156,84.09,39,245.5
+Nijhum Dwip,2,grid,30,FLY-NN,1156,105.49,39,221.9
+Nijhum Dwip,2,grid,30,STOP-IDEAL,1156,140.81,39,201.3
+Nijhum Dwip,2,grid,30,STOP-LEE,1156,309.09,39,49.5
+Nijhum Dwip,2,precision,30,BEST,194,14.87,7,236.3
+Nijhum Dwip,2,precision,30,FLY-LAWN,194,15.83,7,230.2
+Nijhum Dwip,2,precision,30,FLY-NN,194,17.67,7,219.2
+Nijhum Dwip,2,precision,30,STOP-IDEAL,194,23.81,7,199.3
+Nijhum Dwip,2,precision,30,STOP-LEE,194,52.02,7,46.2
+Nijhum Dwip,3,grid,30,BEST,1146,59.96,39,280.8
+Nijhum Dwip,3,grid,30,FLY-LAWN,1146,114.42,39,214.7
+Nijhum Dwip,3,grid,30,FLY-NN,1146,62.32,39,277.1
+Nijhum Dwip,3,grid,30,STOP-IDEAL,1146,119.74,39,221.3
+Nijhum Dwip,3,grid,30,STOP-LEE,1146,286.55,39,46.5
+Nijhum Dwip,3,precision,30,BEST,529,29.29,18,275.1
+Nijhum Dwip,3,precision,30,FLY-LAWN,529,55.42,18,209.4
+Nijhum Dwip,3,precision,30,FLY-NN,529,38.12,18,248.8
+Nijhum Dwip,3,precision,30,STOP-IDEAL,529,56.5,18,217.3
+Nijhum Dwip,3,precision,30,STOP-LEE,529,133.46,18,46.2

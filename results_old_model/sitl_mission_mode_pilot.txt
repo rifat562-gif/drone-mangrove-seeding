@@ -1,0 +1,12 @@
+BEST       acc 0.5: model  111.8 s  SITL  225.4 s  miss median 1.51 m  max 4.80 m  hit 0.238  speed at release 2.09
+BEST       acc 1.0: model  111.8 s  SITL  176.0 s  miss median 1.49 m  max 4.96 m  hit 0.244  speed at release 2.33
+BEST       acc 2.0: model  111.8 s  SITL  151.9 s  miss median 1.64 m  max 5.27 m  hit 0.221  speed at release 2.49
+BEST       acc 0.0: model  111.8 s  SITL   90.4 s  miss median 4.20 m  max 9.38 m  hit 0.086  speed at release 4.00
+FLY-NN     acc 0.5: model  144.4 s  SITL  272.2 s  miss median 2.18 m  max 4.16 m  hit 0.116  speed at release 1.36
+FLY-NN     acc 1.0: model  144.4 s  SITL  182.2 s  miss median 2.28 m  max 4.22 m  hit 0.152  speed at release 1.63
+FLY-NN     acc 2.0: model  144.4 s  SITL  136.3 s  miss median 1.76 m  max 5.30 m  hit 0.128  speed at release 2.09
+FLY-NN     acc 0.0: model  144.4 s  SITL   62.2 s  miss median 4.00 m  max 10.18 m  hit 0.052  speed at release 3.40
+STOP-IDEAL acc 0.5: model  149.9 s  SITL  221.1 s  miss median 0.09 m  max 0.32 m  hit 0.724  speed at release 0.56
+STOP-IDEAL acc 1.0: model  149.9 s  SITL  192.2 s  miss median 0.14 m  max 0.33 m  hit 0.706  speed at release 0.67
+STOP-IDEAL acc 2.0: model  149.9 s  SITL  157.7 s  miss median 0.17 m  max 0.46 m  hit 0.680  speed at release 0.74
+STOP-IDEAL acc 0.0: model  149.9 s  SITL   42.4 s  miss median 3.88 m  max 23.62 m  hit 0.183  speed at release 2.57
