@@ -1,0 +1,27 @@
+Benchmark of Nekovar et al. (2026): Tsiligirides set 2, V = 3 m/s, A = 1.5 m/s2. 'published quick' is their heuristic, 'published exact' their branch-and-bound method.
+Our columns: reward reached with learned (guided) and random velocity lists, and the values per round.
+
+Start and finish at rest
+Tmax 10 published quick 135 published exact 150 | guided 115 [115, 115, 115, 115] 120 s
+Tmax 10 published quick 135 published exact 150 | random 115 [115, 115, 115, 115, 115] 136 s
+Tmax 15 published quick 270 published exact 295 | guided 250 [230, 250, 250, 250] 120 s
+Tmax 15 published quick 270 published exact 295 | random 250 [230, 250, 250, 250] 125 s
+Tmax 20 published quick 355 published exact 355 | guided 340 [325, 340, 340] 120 s
+Tmax 20 published quick 355 published exact 355 | random 340 [325, 335, 340] 120 s
+Tmax 25 published quick 400 published exact 430 | guided 400 [395, 400, 400] 125 s
+Tmax 25 published quick 400 published exact 430 | random 400 [395, 395, 400] 120 s
+Tmax 30 published quick 450 published exact 450 | guided 450 [450, 450, 450, 450, 450, 450, 450, 450] 122 s
+
+Start and finish at any speed
+Tmax 10 published quick 135 published exact 150 | guided 150 [145, 150, 150, 150, 150, 150, 150, 150] 124 s
+Tmax 10 published quick 135 published exact 150 | random 150 [145, 145, 150, 150, 150, 150, 150, 150] 126 s
+Tmax 15 published quick 270 published exact 295 | guided 295 [255, 275, 295, 295, 295, 295, 295] 122 s
+Tmax 15 published quick 270 published exact 295 | random 295 [255, 270, 285, 295, 295, 295, 295, 295, 295] 126 s
+Tmax 20 published quick 355 published exact 355 | guided 355 [350, 355, 355, 355, 355] 120 s
+Tmax 20 published quick 355 published exact 355 | random 355 [350, 355, 355, 355, 355] 120 s
+Tmax 25 published quick 400 published exact 430 | guided 430 [410, 420, 420, 430, 430, 430] 122 s
+Tmax 25 published quick 400 published exact 430 | random 430 [410, 420, 420, 420, 430, 430, 430] 122 s
+Tmax 30 published quick 450 published exact 450 | guided 450 [450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450, 450] 73 s
+
+Closer look at the limit of 10 s with rest at start and finish (dvop/rest10.py 10 1.45 120 0 3000): smallest time found per reward
+120: 10.32 s   125: 10.07 s   130: 10.41 s   135: 10.83 s   140: 11.35 s   145: 11.24 s   150: 11.44 s

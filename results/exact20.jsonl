@@ -1,0 +1,4 @@
+{"name": "chakaria_n20_c10_0", "known": 418.163, "listed": 422.7602424621582, "dp_sec": 13, "tuned": 418.3340704270802, "tuned_rank": 0, "flights": 6000, "worst_listed": 427.21195220947266, "sec": 167}
+{"name": "chakaria_n20_c10_1", "known": 418.938, "listed": 422.43943786621094, "dp_sec": 12, "tuned": 418.31746982024646, "tuned_rank": 5, "flights": 6000, "worst_listed": 426.74929428100586, "sec": 178}
+{"name": "nijhum_n20_c10_0", "known": 418.359, "listed": 422.6901454925537, "dp_sec": 12, "tuned": 418.4773426084678, "tuned_rank": 0, "flights": 6000, "worst_listed": 427.2303352355957, "sec": 165}
+{"name": "nijhum_n20_c10_1", "known": 419.066, "listed": 422.504430770874, "dp_sec": 13, "tuned": 418.46241626717074, "tuned_rank": 6, "flights": 6000, "worst_listed": 426.88304901123047, "sec": 204}
