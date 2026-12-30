@@ -1,0 +1,28 @@
+{
+  "title": "Vehicle routing with velocity-dependent service points: code, results and test instances",
+  "version": "2.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "description": "<p>Code, raw results, planting layouts from satellite images and 58 test instances with best known plans for the paper \"Vehicle routing with velocity-dependent service points: lower bounds and a route search with corner costs\" by R. Ahmed and K. N. Rahman.</p>",
+  "creators": [
+    {
+      "name": "Ahmed, Rifat",
+      "affiliation": "Department of Mechatronics and Industrial Engineering, Chittagong University of Engineering and Technology, Chattogram, Bangladesh",
+      "orcid": "0009-0000-2430-7400"
+    },
+    {
+      "name": "Rahman, Kazi Naimur",
+      "affiliation": "Department of Mechatronics and Industrial Engineering, Chittagong University of Engineering and Technology, Chattogram, Bangladesh"
+    }
+  ],
+  "keywords": [
+    "vehicle routing",
+    "trajectory optimisation",
+    "lower bounds",
+    "turn costs",
+    "drones",
+    "in-flight release"
+  ]
+}
